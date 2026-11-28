@@ -202,3 +202,5 @@ Seven domain feature modules framed strictly through real-world operational cons
 - **Anonymous Inner Class (`new Runnable() { ... }`)**: Compiles to an explicit `.class` file (`Main$1.class`), has its own `this` instance reference, and can instantiate interfaces with multiple methods ([FunctionalPracticeSuite.java:L116-L124](./functional/FunctionalPracticeSuite.java#L116-L124)).
 - **Lambda Expression (`() -> ...`)**: Utilizes JVM `invokedynamic` bytecode without extra `.class` overhead; `this` inside a lambda refers to the enclosing outer class instance.
 
+### video reference
+https://youtu.be/4EP8YzcN0hQ?si=KPVE01cKkydPuXza
